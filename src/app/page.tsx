@@ -56,19 +56,19 @@ export default function LandingPage() {
       testimonials={[
         {
           name: "Ayşe Yılmaz",          handle: "@ayseyilmaz",          testimonial: "Yogisa, huzur dolu atmosferiyle hayatımı değiştirdi. Harika eğitmenler!",          rating: 5,
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EAsFGh7XtAiMEmS3cbieopg15U/uploaded-1779632950269-7hu5gyit.jpg",          imageAlt: "yoga meditation peaceful studio"},
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EAsFGh7XtAiMEmS3cbieopg15U/uploaded-1779632950269-7hu5gyit.jpg?_wi=1",          imageAlt: "yoga meditation peaceful studio"},
         {
           name: "Mehmet Can",          handle: "@mehmetcan",          testimonial: "Ashtanga dersleri çok öğretici ve derinlikli. Herkese tavsiye ederim.",          rating: 5,
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EAsFGh7XtAiMEmS3cbieopg15U/uploaded-1779632950269-ezdh5x41.jpg",          imageAlt: "yoga meditation peaceful studio"},
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EAsFGh7XtAiMEmS3cbieopg15U/uploaded-1779632950269-ezdh5x41.jpg?_wi=1",          imageAlt: "yoga meditation peaceful studio"},
         {
           name: "Zeynep Demir",          handle: "@zeynepd",          testimonial: "Hamak yoga deneyimi çok keyifliydi, kesinlikle denemelisiniz.",          rating: 5,
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EAsFGh7XtAiMEmS3cbieopg15U/uploaded-1779632950269-lsggtfst.jpg",          imageAlt: "yoga meditation peaceful studio"},
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EAsFGh7XtAiMEmS3cbieopg15U/uploaded-1779632950269-lsggtfst.jpg?_wi=1",          imageAlt: "yoga meditation peaceful studio"},
       ]}
       buttons={[
         {
           text: "Bize Ulaşın",          href: "https://wa.me/905338258888"},
       ]}
-      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EAsFGh7XtAiMEmS3cbieopg15U/uploaded-1779632950269-7hu5gyit.jpg"
+      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EAsFGh7XtAiMEmS3cbieopg15U/uploaded-1779632950269-7hu5gyit.jpg?_wi=2"
     />
   </div>
 
@@ -109,11 +109,11 @@ export default function LandingPage() {
       useInvertedBackground={false}
       products={[
         {
-          id: "1",          name: "Vinyasa Yoga",          price: "Grup",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EAsFGh7XtAiMEmS3cbieopg15U/uploaded-1779632950269-ezdh5x41.jpg"},
+          id: "1",          name: "Vinyasa Yoga",          price: "Grup",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EAsFGh7XtAiMEmS3cbieopg15U/uploaded-1779632950269-ezdh5x41.jpg?_wi=2"},
         {
-          id: "2",          name: "Ashtanga",          price: "Grup",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EAsFGh7XtAiMEmS3cbieopg15U/uploaded-1779632950269-lsggtfst.jpg"},
+          id: "2",          name: "Ashtanga",          price: "Grup",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EAsFGh7XtAiMEmS3cbieopg15U/uploaded-1779632950269-lsggtfst.jpg?_wi=2"},
         {
-          id: "3",          name: "Hamak Yoga",          price: "Grup",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EAsFGh7XtAiMEmS3cbieopg15U/uploaded-1779632950269-7hu5gyit.jpg"},
+          id: "3",          name: "Hamak Yoga",          price: "Grup",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EAsFGh7XtAiMEmS3cbieopg15U/uploaded-1779632950269-7hu5gyit.jpg?_wi=3"},
       ]}
       title="Ders Türlerimiz"
       description="Her seviyeye uygun geniş yoga disiplinleri yelpazesi."
@@ -128,11 +128,11 @@ export default function LandingPage() {
       useInvertedBackground={false}
       members={[
         {
-          id: "1",          name: "Sadiye Ağdıran",          role: "Baş Eğitmen",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EAsFGh7XtAiMEmS3cbieopg15U/uploaded-1779632950269-7hu5gyit.jpg"},
+          id: "1",          name: "Sadiye Ağdıran",          role: "Baş Eğitmen",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EAsFGh7XtAiMEmS3cbieopg15U/uploaded-1779632950269-7hu5gyit.jpg?_wi=4"},
         {
-          id: "2",          name: "Yağmur Çetinkaya",          role: "Yoga Eğitmeni",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EAsFGh7XtAiMEmS3cbieopg15U/uploaded-1779632950269-ezdh5x41.jpg"},
+          id: "2",          name: "Yağmur Çetinkaya",          role: "Yoga Eğitmeni",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EAsFGh7XtAiMEmS3cbieopg15U/uploaded-1779632950269-ezdh5x41.jpg?_wi=3"},
         {
-          id: "3",          name: "Gülsefa Dede",          role: "Yoga Eğitmeni",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EAsFGh7XtAiMEmS3cbieopg15U/uploaded-1779632950269-lsggtfst.jpg"},
+          id: "3",          name: "Gülsefa Dede",          role: "Yoga Eğitmeni",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EAsFGh7XtAiMEmS3cbieopg15U/uploaded-1779632950269-lsggtfst.jpg?_wi=3"},
       ]}
       title="Eğitmen Kadromuz"
       description="Alanında uzman, deneyimli yoga eğitmenlerimizle pratiğinizi derinleştirin."
