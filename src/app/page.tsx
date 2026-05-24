@@ -70,7 +70,7 @@ export default function LandingPage() {
           handle: "@ayseyilmaz",
           testimonial: "Yogisa, huzur dolu atmosferiyle hayatımı değiştirdi. Harika eğitmenler!",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/woman-sitting-floor-yellow-scene_23-2148184966.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/woman-sitting-floor-yellow-scene_23-2148184966.jpg?_wi=1",
           imageAlt: "yoga meditation peaceful studio",
         },
         {
@@ -78,7 +78,7 @@ export default function LandingPage() {
           handle: "@mehmetcan",
           testimonial: "Ashtanga dersleri çok öğretici ve derinlikli. Herkese tavsiye ederim.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/full-shot-woman-practicing-selfcare_23-2150229555.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/full-shot-woman-practicing-selfcare_23-2150229555.jpg?_wi=1",
           imageAlt: "yoga meditation peaceful studio",
         },
         {
@@ -86,7 +86,7 @@ export default function LandingPage() {
           handle: "@zeynepd",
           testimonial: "Hamak yoga deneyimi çok keyifliydi, kesinlikle denemelisiniz.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/fit-man-practicing-yoga_23-2151745612.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/fit-man-practicing-yoga_23-2151745612.jpg?_wi=1",
           imageAlt: "yoga meditation peaceful studio",
         },
         {
@@ -94,7 +94,7 @@ export default function LandingPage() {
           handle: "@fatmasen",
           testimonial: "Stüdyo tasarımı çok huzurlu, pratiğe odaklanmak çok kolay.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/lovely-couple-posing-her-home_273609-20713.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/lovely-couple-posing-her-home_273609-20713.jpg?_wi=1",
           imageAlt: "yoga meditation peaceful studio",
         },
         {
@@ -102,7 +102,7 @@ export default function LandingPage() {
           handle: "@selimer",
           testimonial: "Nefes çalışmalarında çok şey öğrendim, eğitmenler profesyonel.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/happy-young-woman-sitting-yoga-studio_171337-13872.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/happy-young-woman-sitting-yoga-studio_171337-13872.jpg?_wi=1",
           imageAlt: "yoga meditation peaceful studio",
         },
       ]}
@@ -112,7 +112,7 @@ export default function LandingPage() {
           href: "https://wa.me/905338258888",
         },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/woman-sitting-floor-yellow-scene_23-2148184966.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/woman-sitting-floor-yellow-scene_23-2148184966.jpg?_wi=2"
       avatars={[
         {
           src: "http://img.b2bpic.net/free-photo/adult-woman-practices-anti-gravity-yoga_158595-4513.jpg",
@@ -209,7 +209,7 @@ export default function LandingPage() {
           id: "1",
           name: "Vinyasa Yoga",
           price: "Grup",
-          imageSrc: "http://img.b2bpic.net/free-photo/full-shot-woman-practicing-selfcare_23-2150229555.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/full-shot-woman-practicing-selfcare_23-2150229555.jpg?_wi=2",
         },
         {
           id: "2",
@@ -258,19 +258,19 @@ export default function LandingPage() {
           id: "1",
           name: "Sadiye Ağdıran",
           role: "Baş Eğitmen",
-          imageSrc: "http://img.b2bpic.net/free-photo/fit-man-practicing-yoga_23-2151745612.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/fit-man-practicing-yoga_23-2151745612.jpg?_wi=2",
         },
         {
           id: "2",
           name: "Yağmur Çetinkaya",
           role: "Yoga Eğitmeni",
-          imageSrc: "http://img.b2bpic.net/free-photo/lovely-couple-posing-her-home_273609-20713.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/lovely-couple-posing-her-home_273609-20713.jpg?_wi=2",
         },
         {
           id: "3",
           name: "Gülsefa Dede",
           role: "Yoga Eğitmeni",
-          imageSrc: "http://img.b2bpic.net/free-photo/happy-young-woman-sitting-yoga-studio_171337-13872.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/happy-young-woman-sitting-yoga-studio_171337-13872.jpg?_wi=2",
         },
         {
           id: "4",
