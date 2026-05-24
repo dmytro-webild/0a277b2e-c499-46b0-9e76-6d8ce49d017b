@@ -31,44 +31,29 @@ export default function LandingPage() {
   <div id="nav" data-section="nav">
       <NavbarLayoutFloatingInline
       navItems={[
-        {
-          name: "Ana Sayfa",          id: "hero"},
-        {
-          name: "Program",          id: "program"},
-        {
-          name: "Eğitmenler",          id: "team"},
-        {
-          name: "İletişim",          id: "contact"},
+        { name: "Ana Sayfa", id: "hero" },
+        { name: "Program", id: "program" },
+        { name: "Eğitmenler", id: "team" },
+        { name: "İletişim", id: "contact" },
       ]}
       brandName="Yogisa Yoga"
-      button={{
-        text: "WhatsApp'tan Yaz",        href: "https://wa.me/905338258888"}}
+      button={{ text: "WhatsApp'tan Yaz", href: "https://wa.me/905338258888" }}
     />
   </div>
 
   <div id="hero" data-section="hero">
       <HeroBillboardTestimonial
       useInvertedBackground={false}
-      background={{
-        variant: "radial-gradient"}}
+      background={{ variant: "radial-gradient" }}
       title="Kendini Yeniden Keşfet"
       description="Lefkoşa’da beden, zihin ve ruh dengesini bir araya getiren Yoga Alliance onaylı yaşam merkezimize hoş geldiniz."
       testimonials={[
-        {
-          name: "Ayşe Yılmaz",          handle: "@ayseyilmaz",          testimonial: "Yogisa, huzur dolu atmosferiyle hayatımı değiştirdi. Harika eğitmenler!",          rating: 5,
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EAsFGh7XtAiMEmS3cbieopg15U/uploaded-1779632950269-7hu5gyit.jpg?_wi=1",          imageAlt: "yoga meditation peaceful studio"},
-        {
-          name: "Mehmet Can",          handle: "@mehmetcan",          testimonial: "Ashtanga dersleri çok öğretici ve derinlikli. Herkese tavsiye ederim.",          rating: 5,
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EAsFGh7XtAiMEmS3cbieopg15U/uploaded-1779632950269-ezdh5x41.jpg?_wi=1",          imageAlt: "yoga meditation peaceful studio"},
-        {
-          name: "Zeynep Demir",          handle: "@zeynepd",          testimonial: "Hamak yoga deneyimi çok keyifliydi, kesinlikle denemelisiniz.",          rating: 5,
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EAsFGh7XtAiMEmS3cbieopg15U/uploaded-1779632950269-lsggtfst.jpg?_wi=1",          imageAlt: "yoga meditation peaceful studio"},
+        { name: "Ayşe Yılmaz", handle: "@ayseyilmaz", testimonial: "Yogisa, huzur dolu atmosferiyle hayatımı değiştirdi. Harika eğitmenler!", rating: 5, imageSrc: "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?q=80&w=600&h=600&auto=format&fit=crop", imageAlt: "Yoga meditation" },
+        { name: "Mehmet Can", handle: "@mehmetcan", testimonial: "Ashtanga dersleri çok öğretici ve derinlikli. Herkese tavsiye ederim.", rating: 5, imageSrc: "https://images.unsplash.com/photo-1506126613408-eca07ce68773?q=80&w=600&h=600&auto=format&fit=crop", imageAlt: "Yoga practice" },
+        { name: "Zeynep Demir", handle: "@zeynepd", testimonial: "Hamak yoga deneyimi çok keyifliydi, kesinlikle denemelisiniz.", rating: 5, imageSrc: "https://images.unsplash.com/photo-1599901860904-17e6ed7083a0?q=80&w=600&h=600&auto=format&fit=crop", imageAlt: "Yoga studio" },
       ]}
-      buttons={[
-        {
-          text: "Bize Ulaşın",          href: "https://wa.me/905338258888"},
-      ]}
-      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EAsFGh7XtAiMEmS3cbieopg15U/uploaded-1779632950269-7hu5gyit.jpg?_wi=2"
+      buttons={[{ text: "Bize Ulaşın", href: "https://wa.me/905338258888" }]}
+      imageSrc="https://images.unsplash.com/photo-1593811167562-9cef4734cc71?q=80&w=1200&h=800&auto=format&fit=crop"
     />
   </div>
 
@@ -76,10 +61,7 @@ export default function LandingPage() {
       <TextAbout
       useInvertedBackground={false}
       title="Yogisa Yoga ve Yaşam Merkezi"
-      buttons={[
-        {
-          text: "WhatsApp İletişim",          href: "https://wa.me/905338258888"},
-      ]}
+      buttons={[{ text: "WhatsApp İletişim", href: "https://wa.me/905338258888" }]}
     />
   </div>
 
@@ -88,14 +70,8 @@ export default function LandingPage() {
       animationType="slide-up"
       textboxLayout="default"
       useInvertedBackground={false}
-      negativeCard={{
-        items: [
-          "Perşembe: Vinyasa",          "Cuma: Nefes ve Yoga",          "Cumartesi: Weekend Flow"],
-      }}
-      positiveCard={{
-        items: [
-          "Pazartesi: Hamak Yoga, Vinyasa",          "Salı: Vinyasa",          "Çarşamba: Ashtanga"],
-      }}
+      negativeCard={{ items: ["Perşembe: Vinyasa", "Cuma: Nefes ve Yoga", "Cumartesi: Weekend Flow"] }}
+      positiveCard={{ items: ["Pazartesi: Hamak Yoga, Vinyasa", "Salı: Vinyasa", "Çarşamba: Ashtanga"] }}
       title="Haftalık Program"
       description="Pratiğini kendin seç, kendine alan aç."
     />
@@ -108,12 +84,9 @@ export default function LandingPage() {
       gridVariant="three-columns-all-equal-width"
       useInvertedBackground={false}
       products={[
-        {
-          id: "1",          name: "Vinyasa Yoga",          price: "Grup",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EAsFGh7XtAiMEmS3cbieopg15U/uploaded-1779632950269-ezdh5x41.jpg?_wi=2"},
-        {
-          id: "2",          name: "Ashtanga",          price: "Grup",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EAsFGh7XtAiMEmS3cbieopg15U/uploaded-1779632950269-lsggtfst.jpg?_wi=2"},
-        {
-          id: "3",          name: "Hamak Yoga",          price: "Grup",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EAsFGh7XtAiMEmS3cbieopg15U/uploaded-1779632950269-7hu5gyit.jpg?_wi=3"},
+        { id: "1", name: "Vinyasa Yoga", price: "Grup", imageSrc: "https://images.unsplash.com/photo-1603988363607-3ed74062d264?q=80&w=800&h=600&auto=format&fit=crop" },
+        { id: "2", name: "Ashtanga", price: "Grup", imageSrc: "https://images.unsplash.com/photo-1552196563-55cd4e45efb3?q=80&w=800&h=600&auto=format&fit=crop" },
+        { id: "3", name: "Hamak Yoga", price: "Grup", imageSrc: "https://images.unsplash.com/photo-1596148190539-324600234125?q=80&w=800&h=600&auto=format&fit=crop" },
       ]}
       title="Ders Türlerimiz"
       description="Her seviyeye uygun geniş yoga disiplinleri yelpazesi."
@@ -127,12 +100,9 @@ export default function LandingPage() {
       gridVariant="four-items-2x2-equal-grid"
       useInvertedBackground={false}
       members={[
-        {
-          id: "1",          name: "Sadiye Ağdıran",          role: "Baş Eğitmen",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EAsFGh7XtAiMEmS3cbieopg15U/uploaded-1779632950269-7hu5gyit.jpg?_wi=4"},
-        {
-          id: "2",          name: "Yağmur Çetinkaya",          role: "Yoga Eğitmeni",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EAsFGh7XtAiMEmS3cbieopg15U/uploaded-1779632950269-ezdh5x41.jpg?_wi=3"},
-        {
-          id: "3",          name: "Gülsefa Dede",          role: "Yoga Eğitmeni",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EAsFGh7XtAiMEmS3cbieopg15U/uploaded-1779632950269-lsggtfst.jpg?_wi=3"},
+        { id: "1", name: "Sadiye Ağdıran", role: "Baş Eğitmen", imageSrc: "https://images.unsplash.com/photo-1575052814086-f385e2e2ad1b?q=80&w=800&h=800&auto=format&fit=crop" },
+        { id: "2", name: "Yağmur Çetinkaya", role: "Yoga Eğitmeni", imageSrc: "https://images.unsplash.com/photo-1594381898411-846e7d193883?q=80&w=800&h=800&auto=format&fit=crop" },
+        { id: "3", name: "Gülsefa Dede", role: "Yoga Eğitmeni", imageSrc: "https://images.unsplash.com/photo-1599901860904-17e6ed7083a0?q=80&w=800&h=800&auto=format&fit=crop" },
       ]}
       title="Eğitmen Kadromuz"
       description="Alanında uzman, deneyimli yoga eğitmenlerimizle pratiğinizi derinleştirin."
@@ -145,10 +115,8 @@ export default function LandingPage() {
       title="Eğitimler ve Programlar"
       tag="Uluslararası Standartlar"
       metrics={[
-        {
-          id: "1",          value: "Yoga Alliance",          description: "Uluslararası Onaylı Eğitmenlik Programları"},
-        {
-          id: "2",          value: "Birebir",          description: "Özel Ders Seçenekleri"},
+        { id: "1", value: "Yoga Alliance", description: "Uluslararası Onaylı Eğitmenlik Programları" },
+        { id: "2", value: "Birebir", description: "Özel Ders Seçenekleri" },
       ]}
       metricsAnimation="slide-up"
     />
@@ -158,10 +126,8 @@ export default function LandingPage() {
       <FaqSplitText
       useInvertedBackground={false}
       faqs={[
-        {
-          id: "1",          title: "Yoga pratiğine yeni başlıyorum, uygun muyum?",          content: "Evet, tüm derslerimiz her seviyeye uygundur."},
-        {
-          id: "2",          title: "Birebir özel ders veriyor musunuz?",          content: "Evet, eğitmen kadromuzla birebir özel seanslar yapıyoruz."},
+        { id: "1", title: "Yoga pratiğine yeni başlıyorum, uygun muyum?", content: "Evet, tüm derslerimiz her seviyeye uygundur." },
+        { id: "2", title: "Birebir özel ders veriyor musunuz?", content: "Evet, eğitmen kadromuzla birebir özel seanslar yapıyoruz." },
       ]}
       sideTitle="Sıkça Sorulan Sorular"
       faqsAnimation="slide-up"
@@ -171,13 +137,9 @@ export default function LandingPage() {
   <div id="contact" data-section="contact">
       <ContactText
       useInvertedBackground={false}
-      background={{
-        variant: "gradient-bars"}}
+      background={{ variant: "gradient-bars" }}
       text="Bize ulaşmak için tıklayın: 0533 825 88 88"
-      buttons={[
-        {
-          text: "WhatsApp ile Kayıt Ol",          href: "https://wa.me/905338258888"},
-      ]}
+      buttons={[{ text: "WhatsApp ile Kayıt Ol", href: "https://wa.me/905338258888" }]}
     />
   </div>
 
@@ -187,10 +149,8 @@ export default function LandingPage() {
       columns={[
         {
           title: "Bağlantılar",          items: [
-            {
-              label: "Ana Sayfa",              href: "#hero"},
-            {
-              label: "İletişim",              href: "#contact"},
+            { label: "Ana Sayfa", href: "#hero" },
+            { label: "İletişim", href: "#contact" },
           ],
         },
       ]}
